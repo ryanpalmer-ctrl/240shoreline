@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>240 Shoreline Loop · Lake Norman · Mooresville</title>
+<meta name="color-scheme" content="light only">
 <link rel="canonical" href="https://240shoreline.com/">
 <link rel="icon" href="img/favicon.png">
 <meta name="description" content="New construction on Lake Norman by Hunt Homes: 240 Shoreline Loop, Mooresville NC 28117. Five bedrooms, each with its own bath, approx. 4,174 heated sq ft on 0.49 acre. Designed by Sakora, est. completion late summer 2027. Pre-sale. Presented by Ryan Palmer, The Agency Charlotte.">
@@ -390,7 +391,7 @@ figure.elev img{width:100%;height:auto;display:block}
 <section class="pad plans" id="plans" style="background:var(--plaster)">
   <div class="wrap">
     <h2 class="h2">Floor plans</h2>
-    <div class="fptabs"><button class="on" data-fp="0">Main level</button><button data-fp="1">Upper level</button><button data-fp="2">Kitchen</button></div>
+    <div class="fptabs"><button class="on" data-fp="0">Main level</button><button data-fp="1">Upper level</button></div>
     <figure class="fpimg" id="fpFig"><img id="fpImg" src="img/plan-main.jpg" alt="Main level floor plan" loading="lazy"></figure>
     <p class="note">About 2,559 sq ft main, 1,615 upper. Measured on site, December 2026; approximate.</p>
     <p style="margin-top:22px"><button class="btn solid" data-gate="docs/240-Shoreline-Floor-Plans.pdf" data-doc="Floor plans">Download the floor plans</button></p>
@@ -519,11 +520,11 @@ history.scrollRestoration = 'manual';
 const nav = $('#nav');
 addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > innerHeight * .8), {passive:true});
 const SEL = [["board-11-mood", "Mood board"], ["board-12-materials", "Material board"], ["board-14-walls", "Wall finishes"], ["board-15-floors", "Floor finishes"], ["board-16-palette", "Color palette"], ["board-17-lighting", "Lighting"], ["board-19-entry", "Entry, foyer and staircase"], ["board-20-living", "Living room"], ["board-22-kitchen", "Kitchen"], ["board-23-scullery", "Scullery"], ["board-24-dining", "Dining room"], ["board-25-primary", "Primary bedroom and dressing room"], ["board-26-ensuite", "Primary ensuite"], ["board-27-powder", "Powder room"], ["board-28-mudroom", "Mudroom"], ["board-29-laundry", "Laundry"], ["board-30-rec", "Upstairs bonus room"], ["board-31-poolbath", "Pool bath"], ["board-32-bedrooms", "Secondary bedrooms"], ["board-33-baths", "Secondary baths"], ["board-34-outdoor", "Outdoor living"], ["board-35-arrival", "Exterior palette and arrival"]];
-const P = [["r-front-dusk","Front at dusk · artist rendering"],["r-lake-dusk","Lake side at dusk · artist rendering"],["r-rear-dusk","Rear and pool terrace at dusk · artist rendering"],["r-rear-day","Rear with pool concept · artist rendering"],["r-lake-day","Lake side by day · artist rendering"],["r-garage-dusk","Garage side at dusk · artist rendering"],["r-front-day","Front by day · artist rendering"],["elevations","Front and side elevations"],["plan-kitchen","Kitchen and scullery plan"],["hunt-pool-dusk","Past Hunt Contracting project"],["hunt-porch","Past Hunt Contracting project"],["hunt-cabana","Past Hunt Contracting project"],["hunt-kitchen","Past Hunt Contracting project"]].concat(SEL.map(s => [s[0], s[1] + " · design board, inspiration imagery"])), PB = "img/";
+const P = [["r-front-dusk","Front at dusk · artist rendering"],["r-lake-dusk","Lake side at dusk · artist rendering"],["r-rear-dusk","Rear and pool terrace at dusk · artist rendering"],["r-rear-day","Rear with pool concept · artist rendering"],["r-lake-day","Lake side by day · artist rendering"],["r-garage-dusk","Garage side at dusk · artist rendering"],["r-front-day","Front by day · artist rendering"],["hunt-pool-dusk","Past Hunt Contracting project"],["hunt-porch","Past Hunt Contracting project"],["hunt-cabana","Past Hunt Contracting project"],["hunt-kitchen","Past Hunt Contracting project"]].concat(SEL.map(s => [s[0], s[1] + " · design board, inspiration imagery"])), PB = "img/";
 const gg = $('#ggrid');
 SEL.forEach(s => { const f = document.createElement('figure'); f.dataset.p = s[0]; f.innerHTML = `<img src="img/${s[0]}.jpg" alt="${s[1]} design board (inspiration imagery)" loading="lazy">`; gg.appendChild(f); });
 const plb = $('#plb'), pimg = $('#plbImg'), pcap = $('#plbCap'); let pi = 0;
-const FP = [["plan-main","Main level"],["plan-upper","Upper level"],["plan-kitchen","Kitchen and scullery"]], FB = "img/";
+const FP = [["plan-main","Main level"],["plan-upper","Upper level"]], FB = "img/";
 let L = P, LB = PB;
 const PH = matchMedia('(max-width:700px)'), MS = n => (PH.matches && /^plan-(main|upper)$/.test(n)) ? '-m' : '';
 if (PH.matches) $('#fpImg').src = FB + 'plan-main-m.jpg';
