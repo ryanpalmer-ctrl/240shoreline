@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>240 Shoreline Loop · Lake Norman · Mooresville</title>
-<meta name="description" content="New construction on Lake Norman by Hunt Homes: 240 Shoreline Loop, Mooresville NC 28117. Five bedrooms, each with its own bath, approx. 4,174 heated sq ft on 0.49 acre. Designed by Sakora, framing now. Pre-sale. Presented by Ryan Palmer, The Agency Charlotte.">
+<link rel="canonical" href="https://240shoreline.com/">
+<link rel="icon" href="img/favicon.png">
+<meta name="description" content="New construction on Lake Norman by Hunt Homes: 240 Shoreline Loop, Mooresville NC 28117. Five bedrooms, each with its own bath, approx. 4,174 heated sq ft on 0.49 acre. Designed by Sakora, framing complete. Pre-sale. Presented by Ryan Palmer, The Agency Charlotte.">
 <meta property="og:title" content="240 Shoreline Loop · Lake Norman">
 <meta property="og:description" content="New construction on Lake Norman by Hunt Homes. Five bedrooms, each with its own bath. Pre-sale.">
 <meta property="og:image" content="https://240shoreline.com/img/r-front-dusk.jpg">
@@ -266,6 +268,25 @@ footer p{max-width:1000px;margin-top:12px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fade{opacity:1;transform:none}}
 
+.burger{display:none}
+@media(max-width:900px){
+#nav,#nav.solid{background:none;backdrop-filter:none;border-bottom:0;padding:16px var(--gut)}
+#nav .lockup .x.x,#nav .lockup svg.hh.hh,#nav .lockup b{display:none}
+#nav .lockup{transition:opacity .35s}
+#nav.solid .lockup{opacity:0;pointer-events:none}
+#nav .links{display:none}
+.burger{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(20,20,20,.78);cursor:pointer;padding:0;position:relative;z-index:2}
+.burger i{display:block;width:20px;height:2px;background:#fff;transition:transform .3s,opacity .3s}
+#nav.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#nav.open .burger i:nth-child(2){opacity:0}
+#nav.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+#nav.open .links{display:flex;flex-direction:column;align-items:flex-start;gap:26px;position:fixed;inset:0;background:#f7f6f4;color:var(--ink);padding:110px var(--gut) 40px}
+#nav.open .links a,#nav.open .links a:not(.cta){display:block;font-size:16px}
+#nav.open .lockup{opacity:0;pointer-events:auto;position:relative;z-index:2;color:var(--ink)}
+}
+@media(max-width:700px){.plans .fpimg img{aspect-ratio:auto}}
+#plb .x{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center}
+
 #nav .lockup .x,footer .lockup .x{display:block;width:1px;height:30px;background:currentColor;opacity:.35}
 #nav .lockup svg.hh{width:38px;height:38px;display:block}
 footer .lockup svg.hh{width:46px;height:46px;display:block}
@@ -311,6 +332,7 @@ figure.elev img{width:100%;height:auto;display:block}
     <a href="#builder">Builder</a>
     <a class="cta" href="#contact">Private Tour</a>
   </div>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </nav>
 
 <header class="hero" id="top">
@@ -320,7 +342,7 @@ figure.elev img{width:100%;height:auto;display:block}
   <div class="copy">
     <h1 class="h1"><span class="reveal-line"><span>240</span></span><span class="reveal-line"><span><em>Shoreline</em></span></span></h1>
     <div class="sub">
-      <p>A new home on Lake Norman, designed by Sakora and built by Hunt Homes. Five bedrooms, each with its own bath, on just under half an acre in Imperial Point. Framing now.</p>
+      <p>A new home on Lake Norman, designed by Sakora and built by Hunt Homes. Five bedrooms, each with its own bath, on just under half an acre in Imperial Point. Framing is done; rough-ins are going in now.</p>
       <div class="eyebrow" style="opacity:.8;margin-bottom:8px">Available now as a pre-sale</div>
       <div class="price">Mooresville, NC</div>
       <div class="eyebrow" style="opacity:.8;margin-top:10px">Artist rendering · est. completion summer 2027</div>
@@ -362,9 +384,9 @@ figure.elev img{width:100%;height:auto;display:block}
       <li><span>Builder</span><div><b>Hunt Homes</b><em>Graham Hunt, Mooresville</em></div></li>
       <li><span>Design</span><div><b>Sakora</b><em>Modern transitional, two stories</em></div></li>
       <li><span>Exterior</span><div><b>Stucco and natural stone</b><em>Black window frames, stucco frieze, precast stone sills</em></div></li>
-      <li><span>Ceilings</span><div><b>10′ main, 9′ upper</b><em>With 8′ interior doors on both floors</em></div></li>
+      <li><span>Ceilings</span><div><b>10 ft main, 9 ft upper</b><em>With 8 ft interior doors on both floors</em></div></li>
       <li><span>Setting</span><div><b>Lot 2, Imperial Point</b><em>0.49 acre on Lake Norman</em></div></li>
-      <li><span>Status</span><div><b>Pre-sale, under construction</b><em>Framing and roof underway, November 2026</em></div></li>
+      <li><span>Status</span><div><b>Pre-sale, under construction</b><em>Framed; rough-ins underway</em></div></li>
     </ul>
   </div>
   <div class="wrap" style="margin-top:60px">
@@ -398,7 +420,7 @@ figure.elev img{width:100%;height:auto;display:block}
   <div class="wrap chapter flip">
     <ul class="specs fade">
       <li><span>Great room</span><div><b>About 45 feet, end to end</b><em>Kitchen, dining and living in one long room facing the porch</em></div></li>
-      <li><span>Kitchen</span><div><b>4′ × 10′ island</b><em>Pop-up power, 48-inch dual-fuel range, panel-ready refrigeration, two dishwashers, speed oven</em></div></li>
+      <li><span>Kitchen</span><div><b>4 × 10 ft island</b><em>Pop-up power, 48-inch dual-fuel range, panel-ready refrigeration, two dishwashers, speed oven</em></div></li>
       <li><span>Scullery</span><div><b>Behind a hidden door</b><em>Second sink and dishwasher, second panel-ready fridge, instant hot water</em></div></li>
       <li><span>Fireplace</span><div><b>60-inch fireplace</b><em>Textured travertine surround in the living room</em></div></li>
       <li><span>To the porch</span><div><b>16-foot sliding doors</b><em>The living room opens straight onto the covered porch</em></div></li>
@@ -442,12 +464,12 @@ figure.elev img{width:100%;height:auto;display:block}
       <figure class="cimg w" data-p="r-rear-dusk"><img src="img/r-rear-dusk.jpg" alt="Rear of the house and pool terrace at dusk, artist rendering" loading="lazy"></figure>
     </div>
     <ul class="specs fade">
-      <li><span>Covered porch</span><div><b>About 26′6″ × 16′</b><em>Opens off the living room through 16-foot sliders</em></div></li>
+      <li><span>Covered porch</span><div><b>About 26 ft 6 in × 16 ft</b><em>Opens off the living room through 16-foot sliders</em></div></li>
       <li><span>Outdoor kitchen</span><div><b>Kitchen and grill</b><em>Under the covered porch</em></div></li>
       <li><span>Comfort</span><div><b>Four 48-inch heaters, automated screens</b><em>Porch season from early spring into late fall</em></div></li>
       <li><span>Pool bath</span><div><b>With its own exterior door</b><em>Straight in from the pool terrace</em></div></li>
       <li><span>Pool + spa</span><div><b>Shown in the renderings</b><em>Pool design is conceptual</em></div></li>
-      <li><span>Lake</span><div><b>50′ lake setback</b><em>Shown on the site plan</em></div></li>
+      <li><span>Lake</span><div><b>50 ft lake setback</b><em>Shown on the site plan</em></div></li>
     </ul>
   </div>
 </section>
@@ -507,7 +529,7 @@ figure.elev img{width:100%;height:auto;display:block}
       <li><span>Builder</span><div><b>Hunt Homes</b><em>Luxury new construction by Hunt Contracting · Graham Hunt, Mooresville</em></div></li>
       <li><span>Specialty</span><div><b>Pools, cabanas, outdoor kitchens</b><em>Covered porches, fireplaces, terraces</em></div></li>
       <li><span>Serves</span><div><b>Lake Norman and Charlotte</b><em>Mooresville, Cornelius, Davidson, Huntersville, Denver</em></div></li>
-      <li><span>Pre-sale</span><div><b>10% deposit to the builder</b><em>Price, plans and current selections set out before you sign</em></div></li>
+      <li><span>Pre-sale</span><div><b>10% deposit, held in escrow with the closing attorney</b><em>Price, plans and current selections set out before you sign</em></div></li>
       <li><span>Selections</span><div><b>Finish it your way</b><em>A selections window after contract, timed to construction</em></div></li>
       <li><span>Warranty</span><div><b>Provided at contract</b><em>Terms and coverage in writing</em></div></li>
     </ul>
@@ -544,9 +566,9 @@ figure.elev img{width:100%;height:auto;display:block}
       <div class="eyebrow red">Private Tours</div>
       <h2 class="h2" style="margin-top:20px">Walk the lot <em>with the plans.</em></h2>
       <div class="rule"></div>
-      <p class="lead">Watch the framing go up, see the water, go through the plans, renderings and selections, and talk through the pre-sale. Pricing on request. By appointment.</p>
+      <p class="lead">Walk the framed house, see the water, go through the plans, renderings and selections, and talk through the pre-sale. Pricing on request. By appointment.</p>
       <p style="margin-top:28px;font-family:var(--serif);font-size:28px">Ryan Palmer</p>
-      <p style="color:var(--mute)">Partner, Luxury Division · The Agency Charlotte &amp; Lake Norman</p>
+      <p style="color:var(--mute)">Founding Partner, Luxury Division · The Agency Charlotte &amp; Lake Norman</p>
       <div class="btns">
         <a class="btn solid" href="mailto:ryan.palmer@theagencyre.com?subject=240%20Shoreline%20Loop%20%E2%80%94%20Private%20Tour">Request a tour</a>
         <a class="btn" href="tel:+15089542159">Call</a>
@@ -559,7 +581,7 @@ figure.elev img{width:100%;height:auto;display:block}
 <footer>
   <div class="wrap">
     <a class="lockup" href="#top" aria-label="The Agency and Hunt Homes"><img src="img/agency-mark.png" alt="The Agency"><i class="x"></i><svg class="hh" viewBox="14 12 172 172" aria-hidden="true"><line x1="24" y1="84.8" x2="100" y2="24" stroke="currentColor" stroke-width="11"/><polygon points="34.5,90.7 45.5,81.8 45.5,172 34.5,172" fill="currentColor"/><line x1="96.6" y1="19.7" x2="151.0" y2="63.3" stroke="currentColor" stroke-width="4.4"/><line x1="169.0" y1="77.7" x2="174" y2="81.7" stroke="currentColor" stroke-width="4.4"/><polygon points="96.0,41.5 100,38.2 104.0,41.5 104.0,172 96.0,172" fill="currentColor"/><rect x="155.5" y="40" width="9" height="132" fill="currentColor"/><rect x="150.5" y="36" width="19" height="4.2" fill="currentColor"/><rect x="40" y="111.8" width="60" height="4.4" fill="currentColor"/><rect x="100" y="133.8" width="60" height="4.4" fill="currentColor"/><rect x="90" y="167.8" width="20" height="4.2" fill="currentColor"/><rect x="150" y="167.8" width="20" height="4.2" fill="currentColor"/><rect x="30.5" y="167.8" width="19" height="4.2" fill="currentColor"/></svg></a>
-    <p>240 Shoreline Loop, Mooresville, NC 28117. Proposed new construction by Hunt Homes (Hunt Custom Building LLC), offered as a pre-sale. The renderings, elevations, floor plans, selections and design boards are illustrative and preliminary; pool, spa, landscaping and furnishings shown in renderings are conceptual. Photos of past Hunt Contracting projects do not show this home. Photos on the design boards are inspiration images and do not show this home. Final design, specifications, materials, finishes, features and pricing may change without notice. Square footage, lot size and room dimensions are approximate, taken from builder plans, and may differ from the finished home. Completion timing is an estimate. Information deemed reliable but not guaranteed; buyers should verify all details, including school assignments.</p>
+    <p>240 Shoreline Loop, Mooresville, NC 28117. Proposed new construction by Hunt Homes (Hunt Custom Building LLC), offered as a pre-sale. The renderings, elevations, floor plans, selections and design boards are illustrative and preliminary; pool, spa, landscaping and furnishings shown in renderings are conceptual. Photos of past Hunt Contracting projects do not show this home. Photos on the design boards are inspiration images and do not show this home. Final design, specifications, materials, finishes, features and pricing may change without notice. Square footage, lot size and room dimensions are approximate, measured on site and taken from builder plans, and may differ from the finished home. Completion timing is an estimate. Information deemed reliable but not guaranteed; buyers should verify all details, including school assignments.</p>
     <p>Ryan Palmer, NC Lic. 315654 · The Agency Charlotte, NC Firm Lic. C37988 · 3540 Toringdon Way, Suite 125, Charlotte, NC 28277. An independently owned and operated franchisee of The Agency Real Estate Franchising, LLC. Equal Housing Opportunity.</p>
   </div>
 </footer>
@@ -582,9 +604,14 @@ SEL.forEach(s => { const f = document.createElement('figure'); f.dataset.p = s[0
 const plb = $('#plb'), pimg = $('#plbImg'), pcap = $('#plbCap'); let pi = 0;
 const FP = [["plan-main","Main level"],["plan-upper","Upper level"],["plan-kitchen","Kitchen and scullery"]], FB = "img/";
 let L = P, LB = PB;
+const PH = matchMedia('(max-width:700px)'), MS = n => (PH.matches && /^plan-(main|upper)$/.test(n)) ? '-m' : '';
+if (PH.matches) $('#fpImg').src = FB + 'plan-main-m.jpg';
+const bg = $('.burger');
+bg.addEventListener('click', () => { const o = nav.classList.toggle('open'); bg.setAttribute('aria-expanded', o); });
+$$('#nav .links a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); bg.setAttribute('aria-expanded', false); }));
 function showP(i){
   pi = (i + L.length) % L.length;
-  pimg.src = LB + L[pi][0] + '.jpg'; pimg.alt = L[pi][1] || '240 Shoreline Loop';
+  pimg.src = LB + L[pi][0] + MS(L[pi][0]) + '.jpg'; pimg.alt = L[pi][1] || '240 Shoreline Loop';
   pcap.textContent = (L[pi][1] ? L[pi][1] + '  ·  ' : '') + (pi + 1) + ' / ' + L.length;
   [1, -1].forEach(d => { new Image().src = LB + L[(pi + d + L.length) % L.length][0] + '.jpg'; });
 }
@@ -593,7 +620,7 @@ function openP(id){ const i = P.findIndex(p => p[0] === id); openList(P, PB, i <
 let fpi = 0;
 $$('[data-fp]').forEach(b => b.addEventListener('click', () => {
   fpi = +b.dataset.fp; $$('[data-fp]').forEach(x => x.classList.toggle('on', x === b));
-  $('#fpImg').src = FB + FP[fpi][0] + '.jpg'; $('#fpImg').alt = FP[fpi][1] + ' floor plan';
+  $('#fpImg').src = FB + FP[fpi][0] + MS(FP[fpi][0]) + '.jpg'; $('#fpImg').alt = FP[fpi][1] + ' floor plan';
 }));
 $('#fpFig').addEventListener('click', () => openList(FP, FB, fpi));
 function closeP(){ plb.classList.remove('open'); document.body.style.overflow = ''; pimg.removeAttribute('src'); }
