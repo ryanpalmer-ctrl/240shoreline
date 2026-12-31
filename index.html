@@ -6,7 +6,7 @@
 <title>240 Shoreline Loop · Lake Norman · Mooresville</title>
 <link rel="canonical" href="https://240shoreline.com/">
 <link rel="icon" href="img/favicon.png">
-<meta name="description" content="New construction on Lake Norman by Hunt Homes: 240 Shoreline Loop, Mooresville NC 28117. Five bedrooms, each with its own bath, approx. 4,174 heated sq ft on 0.49 acre. Designed by Sakora, framing complete, est. completion late summer 2027. Pre-sale. Presented by Ryan Palmer, The Agency Charlotte.">
+<meta name="description" content="New construction on Lake Norman by Hunt Homes: 240 Shoreline Loop, Mooresville NC 28117. Five bedrooms, each with its own bath, approx. 4,174 heated sq ft on 0.49 acre. Designed by Sakora, est. completion late summer 2027. Pre-sale. Presented by Ryan Palmer, The Agency Charlotte.">
 <meta property="og:title" content="240 Shoreline Loop · Lake Norman">
 <meta property="og:description" content="New construction on Lake Norman by Hunt Homes. Five bedrooms, each with its own bath. Pre-sale.">
 <meta property="og:image" content="https://240shoreline.com/img/r-front-dusk.jpg">
@@ -318,6 +318,17 @@ figure.elev img{width:100%;height:auto;display:block}
 .palette .sw span{display:block;font-size:12px;color:var(--mute);margin-top:4px;letter-spacing:.04em}
 .palette .fine{font-size:12px;color:var(--mute);margin-top:20px}
 @media(max-width:800px){.palette{grid-template-columns:1fr;gap:40px;margin-top:56px}.palette .sw{grid-template-columns:repeat(2,1fr)}}
+
+.note{margin-top:14px;font-size:13px;color:var(--mute)}
+.dark .note{color:rgba(255,255,255,.6)}
+#renderings .h2,#plans .h2,#design .h2{margin-bottom:6px}
+.cimg.board{background:#ede6dc}
+.wideimg{margin:34px 0 0;cursor:zoom-in;overflow:hidden}
+.wideimg img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+.specs.row{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:34px;border-top:0}
+.specs.row li{grid-template-columns:1fr;gap:6px;border-top:1px solid rgba(255,255,255,.16)}
+@media(max-width:800px){.wideimg img{aspect-ratio:4/3}.specs.row{grid-template-columns:1fr}}
+.cimg.board img{aspect-ratio:auto;object-fit:contain}
 </style>
 </head>
 <body>
@@ -327,7 +338,7 @@ figure.elev img{width:100%;height:auto;display:block}
   <div class="links">
     <a href="#renderings">Renderings</a>
     <a href="#plans">Floor Plans</a>
-    <a href="#residence">The Residence</a>
+    <a href="#inside">Inside</a>
     <a href="#outside">Outdoor</a>
     <a href="#design">Design</a>
     <a href="#builder">Builder</a>
@@ -343,8 +354,7 @@ figure.elev img{width:100%;height:auto;display:block}
   <div class="copy">
     <h1 class="h1">240 Shoreline</h1>
     <div class="sub">
-      <p>A new home on Lake Norman, designed by Sakora and built by Hunt Homes. Five bedrooms, each with its own bath, on just under half an acre in Imperial Point. Framing is done; rough-ins are going in now.</p>
-      <div class="eyebrow" style="opacity:.8;margin-bottom:8px">Available now as a pre-sale</div>
+      <p>New construction on Lake Norman by Hunt Homes, designed by Sakora. Offered as a pre-sale.</p>
       <div class="price">Mooresville, NC</div>
       <div class="eyebrow" style="opacity:.8;margin-top:10px">Artist rendering · est. completion late summer 2027</div>
     </div>
@@ -358,117 +368,72 @@ figure.elev img{width:100%;height:auto;display:block}
     <div class="stat"><b>4,174</b><span class="eyebrow">Heated sq ft, approx.</span></div>
     <div class="stat"><b>0.49</b><span class="eyebrow">Acre on the lake</span></div>
     <div class="stat"><b>2</b><span class="eyebrow">Car garage</span></div>
-    <div class="stat"><b>2027</b><span class="eyebrow">Late summer · est. completion</span></div>
+    <div class="stat"><b>2027</b><span class="eyebrow">Est. completion</span></div>
   </div>
 </div>
 
 <section class="pad" id="renderings">
   <div class="wrap">
-    <div class="head">
-      <div>
-        <h2 class="h2">Renderings</h2>
-      </div>
-      <p class="lead" style="max-width:440px;color:var(--mute)">Sakora's renderings of the finished house. Tap to open full size.</p>
-    </div>
+    <h2 class="h2">Renderings</h2>
     <div class="rgrid">
       <figure class="big" data-p="r-lake-dusk"><img src="img/r-lake-dusk.jpg" alt="Lake side of the house at dusk, artist rendering" loading="lazy"></figure>
       <figure data-p="r-rear-dusk"><img src="img/r-rear-dusk.jpg" alt="Rear of the house and pool terrace at dusk, artist rendering" loading="lazy"></figure>
       <figure data-p="r-rear-day"><img src="img/r-rear-day.jpg" alt="Rear of the house with pool concept, artist rendering" loading="lazy"></figure>
       <figure data-p="r-lake-day"><img src="img/r-lake-day.jpg" alt="Lake side of the house by day, artist rendering" loading="lazy"></figure>
       <figure data-p="r-garage-dusk"><img src="img/r-garage-dusk.jpg" alt="Garage side at dusk, artist rendering" loading="lazy"></figure>
-      <figure data-p="r-front-dusk"><img src="img/r-front-dusk.jpg" alt="Front of the house at dusk, artist rendering" loading="lazy"></figure>
+      <figure data-p="r-front-day"><img src="img/r-front-day.jpg" alt="Front of the house by day, artist rendering" loading="lazy"></figure>
     </div>
-    <p style="margin-top:14px;font-size:13px;color:var(--mute)">Artist renderings. Pool, landscaping and furnishings are conceptual.</p>
+    <p class="note">Artist renderings. Pool, landscaping and furnishings are conceptual.</p>
   </div>
 </section>
 
-<section class="pad stone plans" id="plans" style="background:var(--plaster)">
+<section class="pad plans" id="plans" style="background:var(--plaster)">
   <div class="wrap">
-    <div class="head">
-      <div>
-        <h2 class="h2">Floor plans</h2>
-      </div>
-      <p class="lead" style="max-width:440px;color:var(--mute)">The primary suite, kitchen, scullery, great room, mud room, laundry and two powder rooms are on the main level. Four bedrooms with their own baths and a bonus room open to the foyer are upstairs.</p>
-    </div>
+    <h2 class="h2">Floor plans</h2>
     <div class="fptabs"><button class="on" data-fp="0">Main level</button><button data-fp="1">Upper level</button><button data-fp="2">Kitchen</button></div>
     <figure class="fpimg" id="fpFig"><img id="fpImg" src="img/plan-main.jpg" alt="Main level floor plan" loading="lazy"></figure>
-    <p style="margin-top:14px;font-size:13px;color:var(--mute)">About 4,174 heated sq ft in all: about 2,559 on the main level and 1,615 upstairs, measured on site in December 2026. Tap the plan to open it full size. The kitchen plan is from Sakora's revised plans dated October 16, 2026. Room sizes, layout and square footage are approximate and may change as the home is finished.</p>
+    <p class="note">About 2,559 sq ft main, 1,615 upper. Measured on site, December 2026; approximate.</p>
     <p style="margin-top:22px"><button class="btn solid" data-gate="docs/240-Shoreline-Floor-Plans.pdf" data-doc="Floor plans">Download the floor plans</button></p>
   </div>
 </section>
 
-<section class="pad" id="residence">
+<section class="pad" id="inside">
   <div class="wrap chapter">
-    <div class="sticky hasimg">
-      <h2 class="h2">The residence</h2>
-      <div class="rule"></div>
-      <p class="lead">Stucco over a natural stone base, black window frames, low hipped roofs and a 60-inch wood entry door. The interiors take their cue from older European houses: white oak, limestone, plaster textures and brass.</p>
-      <figure class="cimg w" data-p="r-front-day"><img src="img/r-front-day.jpg" alt="Front rendering of 240 Shoreline Loop" loading="lazy"></figure>
-    </div>
-    <ul class="specs">
-      <li><span>Builder</span><div><b>Hunt Homes</b><em>Graham Hunt, Mooresville</em></div></li>
-      <li><span>Design</span><div><b>Sakora</b><em>Modern transitional, two stories</em></div></li>
-      <li><span>Exterior</span><div><b>Stucco and natural stone</b><em>Black window frames, stucco frieze, precast stone sills</em></div></li>
-      <li><span>Ceilings</span><div><b>10 ft main, 9 ft upper</b><em>With 8 ft interior doors on both floors</em></div></li>
-      <li><span>Setting</span><div><b>Lot 2, Imperial Point</b><em>0.49 acre on Lake Norman</em></div></li>
-      <li><span>Status</span><div><b>Pre-sale, under construction</b><em>Framed; rough-ins underway</em></div></li>
-    </ul>
-  </div>
-  <div class="wrap" style="margin-top:60px">
-    <figure class="w elev" data-p="elevations"><img src="img/elevations.jpg" alt="Front (east) and side elevation drawings" loading="lazy"></figure>
-    <p style="margin:14px auto 0;max-width:1000px;font-size:13px;color:var(--mute)">Front (east) and side elevations from the architectural set. Tap to open full size.</p>
-  </div>
-</section>
-
-<section class="pad stone" id="inside">
-  <div class="wrap chapter flip">
-    <ul class="specs">
-      <li><span>Great room</span><div><b>About 45 feet, end to end</b><em>Kitchen, dining and living in one long room facing the porch</em></div></li>
-      <li><span>Kitchen</span><div><b>4 × 10 ft island</b><em>Pop-up power, 48-inch dual-fuel range, panel-ready refrigeration, two dishwashers, speed oven</em></div></li>
-      <li><span>Scullery</span><div><b>Behind a hidden door</b><em>Second sink and dishwasher, second panel-ready refrigeration, instant hot water</em></div></li>
-      <li><span>Fireplace</span><div><b>60-inch fireplace</b><em>Textured travertine surround in the living room</em></div></li>
-      <li><span>To the porch</span><div><b>16-foot sliding doors</b><em>The living room opens straight onto the covered porch</em></div></li>
-      <li><span>Mud room</span><div><b>Island and cubbies</b><em>Off the garage and the side porch</em></div></li>
-      <li><span>Primary suite</span><div><b>Lake end of the main level</b><em>Bedroom about 16 ft across, freestanding tub, two 72-inch vanities</em></div></li>
-      <li><span>Upstairs</span><div><b>Four bedrooms, each with its own bath</b><em>Around a bonus room, walk-in closets off the bedrooms</em></div></li>
-      <li><span>Primary dressing</span><div><b>Built-ins and an island</b><em>Right next to the laundry</em></div></li>
-    </ul>
     <div class="sticky hasimg">
       <h2 class="h2">Inside</h2>
       <div class="rule"></div>
-      <p class="lead">The foyer opens to a great room of about 45 feet, with the kitchen at one end, the living room at the other and the covered porch across the back.</p>
-      <figure class="cimg w" data-p="plan-kitchen"><img src="img/plan-kitchen.jpg" alt="Kitchen and scullery plan" loading="lazy" style="object-fit:contain;background:#fff"></figure>
+      <p class="lead">A 45-foot great room, kitchen at one end, fireplace at the other, opening onto the covered porch.</p>
+      <figure class="cimg board" data-p="board-22-kitchen"><img src="img/board-22-kitchen.jpg" alt="Kitchen concept board from the design packet (inspiration imagery)" loading="lazy"></figure>
+      <p class="note">Kitchen concept board. Inspiration images, not this house.</p>
     </div>
+    <ul class="specs">
+      <li><span>Kitchen</span><div><b>4 × 10 ft island</b><em>48-inch range, two dishwashers</em></div></li>
+      <li><span>Scullery</span><div><b>Behind a hidden door</b><em>Second sink and dishwasher</em></div></li>
+      <li><span>Living</span><div><b>60-inch fireplace</b><em>16-foot sliders to the porch</em></div></li>
+      <li><span>Primary suite</span><div><b>Main level, lake end</b><em>Freestanding tub, dressing room</em></div></li>
+      <li><span>Upstairs</span><div><b>Four bedrooms, each with a bath</b><em>Plus a bonus room</em></div></li>
+      <li><span>Ceilings</span><div><b>10 ft main, 9 ft upper</b></div></li>
+    </ul>
   </div>
 </section>
 
 <section class="pad dark" id="outside">
-  <div class="wrap chapter">
-    <div class="sticky hasimg">
-      <h2 class="h2">Outdoor living</h2>
-      <div class="rule"></div>
-      <p class="lead">The covered porch runs about 26½ by 16 feet off the living room, with an outdoor kitchen and grill, four overhead heaters and automated screens. The spa sits close by, and the pool bath opens straight to the outside.</p>
-      <figure class="cimg w" data-p="r-rear-dusk"><img src="img/r-rear-dusk.jpg" alt="Rear of the house and pool terrace at dusk, artist rendering" loading="lazy"></figure>
-    </div>
-    <ul class="specs">
-      <li><span>Covered porch</span><div><b>About 26 ft 6 in × 16 ft</b><em>Opens off the living room through 16-foot sliders</em></div></li>
-      <li><span>Outdoor kitchen</span><div><b>Kitchen and grill</b><em>Under the covered porch</em></div></li>
-      <li><span>Comfort</span><div><b>Four 48-inch heaters, automated screens</b><em>Porch season from early spring into late fall</em></div></li>
-      <li><span>Pool bath</span><div><b>With its own exterior door</b><em>Straight in from the pool terrace</em></div></li>
-      <li><span>Pool + spa</span><div><b>Shown in the renderings</b><em>Pool design is conceptual</em></div></li>
-      <li><span>Lake</span><div><b>50 ft lake setback</b><em>Shown on the site plan</em></div></li>
+  <div class="wrap">
+    <h2 class="h2">Outdoor living</h2>
+    <div class="rule"></div>
+    <figure class="wideimg" data-p="r-rear-dusk"><img src="img/r-rear-dusk.jpg" alt="Rear of the house and pool terrace at dusk, artist rendering" loading="lazy"></figure>
+    <ul class="specs row">
+      <li><span>Covered porch</span><div><b>About 26½ × 16 ft</b><em>Outdoor kitchen, heaters, automated screens</em></div></li>
+      <li><span>Pool bath</span><div><b>Its own exterior door</b><em>Straight in from the terrace</em></div></li>
+      <li><span>Pool + spa</span><div><b>Conceptual</b><em>As shown in the renderings</em></div></li>
     </ul>
   </div>
 </section>
 
 <section class="pad gallery" id="design">
   <div class="wrap">
-    <div class="head">
-      <div>
-        <h2 class="h2">Design packet</h2>
-      </div>
-      <p class="lead" style="max-width:440px;color:var(--mute)">Hunt's interior design presentation, room by room. Much of it is already on the selections schedule; the rest is finished with the buyer. Photos on the boards are inspiration images, not this house.</p>
-    </div>
+    <h2 class="h2">Design packet</h2>
+    <p class="note" style="margin-top:14px">Hunt's room-by-room design boards. Inspiration images, not this house.</p>
   </div>
   <div class="sbox">
     <button class="sa sl" aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -490,12 +455,10 @@ figure.elev img{width:100%;height:auto;display:block}
       <p class="fine">Screen colors are approximate.</p>
     </div>
     <ul class="specs">
-      <li><span>Floors</span><div><b>7½-inch wide-plank white oak</b><em>Main living areas, bedrooms and upstairs</em></div></li>
-      <li><span>Primary bath</span><div><b>Heated floors</b><em>70-inch freestanding tub, rain shower with hand shower</em></div></li>
-      <li><span>Fixtures</span><div><b>Brushed brass, champagne bronze</b><em>Plumbing fixtures throughout</em></div></li>
-      <li><span>Lighting</span><div><b>Alabaster, rope and brass</b><em>Sconces, pendants and designer ceiling fans</em></div></li>
-      <li><span>Laundry</span><div><b>Honed marble checkerboard</b><em>Floor</em></div></li>
-      <li><span>Systems</span><div><b>Tankless water heater</b><em>Propane gas</em></div></li>
+      <li><span>Floors</span><div><b>7½-inch white oak</b></div></li>
+      <li><span>Primary bath</span><div><b>Heated floors, 70-inch tub</b></div></li>
+      <li><span>Fixtures</span><div><b>Brushed brass, champagne bronze</b></div></li>
+      <li><span>Exterior</span><div><b>Stucco, natural stone, black windows</b></div></li>
     </ul>
   </div>
 </section>
@@ -504,42 +467,20 @@ figure.elev img{width:100%;height:auto;display:block}
   <div class="wrap chapter">
     <div class="sticky hasimg">
       <img class="hhlogo" src="img/hunt-homes-stacked.svg" alt="Hunt Homes">
-      <h2 class="h2">The builder</h2>
-      <div class="rule"></div>
-      <p class="lead">Hunt Homes is the new-construction side of Hunt Contracting, a second-generation Lake Norman builder. Graham Hunt's work includes a new home in Mooresville, custom homes for private clients, projects in Little Laurel, and a long list of pool houses, porches and additions. He's on site at 240 Shoreline from demolition through the final walk.</p>
-      <figure class="cimg w" data-p="hunt-pool-dusk"><img src="img/hunt-pool-dusk.jpg" alt="A Hunt Contracting pool and outdoor living project" loading="lazy"></figure>
+      <p class="lead">Hunt Homes is the new-construction side of Hunt Contracting, a second-generation Lake Norman builder led by Graham Hunt.</p>
     </div>
     <ul class="specs">
-      <li><span>Builder</span><div><b>Hunt Homes</b><em>Luxury new construction by Hunt Contracting · Graham Hunt, Mooresville</em></div></li>
-      <li><span>Specialty</span><div><b>Pools, cabanas, outdoor kitchens</b><em>Covered porches, fireplaces, terraces</em></div></li>
-      <li><span>Serves</span><div><b>Lake Norman and Charlotte</b><em>Mooresville, Cornelius, Davidson, Huntersville, Denver</em></div></li>
-      <li><span>Pre-sale</span><div><b>10% deposit, held in escrow with the closing attorney</b><em>Price, plans and current selections set out before you sign</em></div></li>
-      <li><span>Selections</span><div><b>Finish it your way</b><em>A selections window after contract, timed to construction</em></div></li>
-      <li><span>Warranty</span><div><b>Provided at contract</b><em>Terms and coverage in writing</em></div></li>
+      <li><span>Pre-sale</span><div><b>10% deposit, held in escrow</b><em>With the closing attorney</em></div></li>
+      <li><span>Selections</span><div><b>Finish it your way</b><em>Selections window after contract</em></div></li>
+      <li><span>Warranty</span><div><b>In writing at contract</b></div></li>
     </ul>
   </div>
   <div class="wrap hgrid">
+    <figure data-p="hunt-pool-dusk"><img src="img/hunt-pool-dusk.jpg" alt="Hunt Contracting pool project" loading="lazy"></figure>
     <figure data-p="hunt-porch"><img src="img/hunt-porch.jpg" alt="Hunt Contracting covered porch project" loading="lazy"></figure>
     <figure data-p="hunt-cabana"><img src="img/hunt-cabana.jpg" alt="Hunt Contracting cabana project" loading="lazy"></figure>
-    <figure data-p="hunt-kitchen"><img src="img/hunt-kitchen.jpg" alt="Hunt Contracting outdoor kitchen project" loading="lazy"></figure>
   </div>
-  <p class="wrap" style="margin-top:14px;font-size:13px;opacity:.6">Past Hunt Contracting projects, not this home.</p>
-</section>
-
-<section class="pad loc stone">
-  <div class="wrap grid">
-    <div>
-      <h2 class="h2">Imperial Point, Lake Norman</h2>
-      <div class="rule"></div>
-      <p class="lead">Shoreline Loop in Mooresville, on the water in Iredell County.</p>
-      <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=240+Shoreline+Loop+Mooresville+NC+28117" target="_blank" rel="noopener">Open in Maps</a>
-    </div>
-    <ul class="specs">
-      <li><span>Address</span><div><b>240 Shoreline Loop</b><em>Mooresville, NC 28117</em></div></li>
-      <li><span>Lot</span><div><b>Lot 2, Imperial Point</b><em>Iredell County</em></div></li>
-      <li><span>Schools</span><div><b>To be confirmed</b><em>Verify school assignments with the district</em></div></li>
-    </ul>
-  </div>
+  <p class="wrap note" style="opacity:.7">Past Hunt Contracting projects, not this home.</p>
 </section>
 
 <section class="pad contact" id="contact">
@@ -548,7 +489,7 @@ figure.elev img{width:100%;height:auto;display:block}
     <div>
       <h2 class="h2">Private tours</h2>
       <div class="rule"></div>
-      <p class="lead">Walk the framed house, see the water, go through the plans, renderings and selections, and talk through the pre-sale. Pricing on request. By appointment.</p>
+      <p class="lead">Walk the house and the waterfront. By appointment; pricing on request.</p>
       <p style="margin-top:28px;font-family:var(--serif);font-size:28px">Ryan Palmer</p>
       <p style="color:var(--mute)">Founding Partner, Luxury Division · The Agency Charlotte &amp; Lake Norman</p>
       <div class="btns">
@@ -556,6 +497,7 @@ figure.elev img{width:100%;height:auto;display:block}
         <a class="btn" href="tel:+15089542159">Call</a>
         <a class="btn" href="sms:+15089542159?&amp;body=Hi%20Ryan%2C%20I%27m%20interested%20in%20240%20Shoreline%20Loop.">Text</a>
       </div>
+      <p class="note" style="margin-top:30px">240 Shoreline Loop, Mooresville, NC 28117 · Lot 2, Imperial Point, Iredell County · <a href="https://www.google.com/maps/search/?api=1&amp;query=240+Shoreline+Loop+Mooresville+NC+28117" target="_blank" rel="noopener" style="text-decoration:underline">Open in Maps</a></p>
     </div>
   </div>
 </section>
